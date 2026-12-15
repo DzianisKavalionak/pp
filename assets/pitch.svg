@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="632" height="340" viewBox="0 0 632 340" fill="none">
+<defs>
+ <pattern id="grass" width="104" height="120" patternUnits="userSpaceOnUse"><rect width="52" height="120" fill="#f3f5ff" opacity=".025"/></pattern>
+ <pattern id="print" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#fff" opacity=".09"/></pattern>
+ <radialGradient id="l"><stop stop-color="#ffdc28" stop-opacity=".24"/><stop offset="1" stop-color="#ffdc28" stop-opacity="0"/></radialGradient>
+</defs>
+<g transform="translate(418 180) rotate(-23)" stroke="#fff" stroke-opacity=".23" stroke-width="2">
+<rect x="-355" y="-204" width="692" height="408" fill="url(#grass)"/>
+<path d="M0 -204v408M337 -101H238V101H337M337 -50H302V50H337M238 -48a58 58 0 0 0 0 96"/>
+<circle r="69"/><circle r="5" fill="#fff"/><path d="M-330 150Q-184-40-8 0" stroke-opacity=".7" stroke-width="3" stroke-dasharray="6 10"/>
+</g>
+<circle cx="418" cy="180" r="220" fill="url(#l)"/>
+<circle cx="418" cy="180" r="100" stroke="#ffdc28" opacity=".2"/><circle cx="418" cy="180" r="130" stroke="#ffdc28" opacity=".09"/>
+<path d="M408 174 421 180 410 191" stroke="#ffdc28" stroke-width="4.5"/><g color="#ffdc28" stroke="currentColor" stroke-width="3.5"><path d="m248 89 16 16m0-16-16 16m260 140 16 16m0-16-16 16"/><circle cx="300" cy="242" r="10"/><circle cx="510" cy="67" r="10"/></g><rect width="632" height="340" fill="url(#print)"/>
+</svg>
